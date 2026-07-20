@@ -1,0 +1,23 @@
+# ── Konfigurasi lokal ───────────────────────────────────────────────────────
+app/config/Config.php
+app/config/Database.php
+
+# ── Upload file produk & bukti pembayaran (generated, bukan source code) ────
+public/uploads/*
+!public/uploads/.gitkeep
+
+# ── IDE & OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Log & cache ───────────────────────────────────────────────────────────────
+*.log
+*.cache
+/tmp/
+
+# ── Dependency (jika suatu saat pakai Composer) ───────────────────────────────
+vendor/
+composer.lock
